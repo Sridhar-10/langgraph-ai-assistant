@@ -1,4 +1,4 @@
-# LangGraph AI Chatbot
+# LangGraph AI Assistant
 
 An AI-powered conversational assistant built using **LangGraph, Groq, FastAPI, React, TypeScript, and ChromaDB**. The application supports intelligent conversations, tool calling, document-based question answering (RAG), PDF uploads, and real-time streaming responses.
 
