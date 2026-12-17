@@ -1,0 +1,13 @@
+langchain
+langgraph
+langchain-groq
+langchain-community
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+python-dotenv
+python-multipart
+requests
+pypdf
+fastapi
+uvicorn[standard]
